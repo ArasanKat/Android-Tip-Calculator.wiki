@@ -1,6 +1,6 @@
 Welcome to the Android-Tip-Calculator wiki!
 
-How to Run
+**How to Run**
 
 When opened with Android Studio you will be prompted about iml files (missing modules). Choose the option to remove the files. 
 
